@@ -69,6 +69,14 @@ header{
   margin: 16px 0;
 }
 
+.post-title{
+  text-align: center;
+}
+
+.post-image{
+  height: 600px;
+}
+
 .vote-section{
   display: flex;
   flex-direction: column;
@@ -92,8 +100,13 @@ header{
   margin: 0;
 }
 
-.comment-icon-container svg:hover{
+.comment-icon-container svg{
+  color: black;             /* default fill color */
+  transition: color 0.3s ease;
   cursor: pointer;
+}
+.comment-icon-container svg:hover{
+  color: #0ea5e9;
 }
 
 .logo p span{

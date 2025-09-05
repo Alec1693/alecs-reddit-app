@@ -25,7 +25,7 @@ export default function Post({data}){
                     <FontAwesomeIcon icon={faArrowDown} />
                 </div>
                 <div className='post-content'>
-                    <h2>{data.title}</h2>
+                    <h2 className='post-title'>{data.title}</h2>
                     <div className='post-image-container'>
                         {data.mediaType === 'image' ? <img src={data.thumbnail} alt="Post" className="post-image" /> : null}
                     </div>
